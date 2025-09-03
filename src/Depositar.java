@@ -5,7 +5,14 @@ public class Depositar {
     private double saldo=0;
 
 
-
+    public void deposito(){
+        System.out.println("Ingresa el valor a depositar");
+        Scanner sc = new Scanner(System.in);
+        monto = sc.nextDouble();
+        saldo+=monto;
+        System.out.println("Monto depositado "+saldo);
+    }
+    
     public double getMonto() {
         return monto;
     }
