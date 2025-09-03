@@ -12,7 +12,7 @@ public class Depositar {
         saldo+=monto;
         System.out.println("Monto depositado "+saldo);
     }
-    
+
     public double getMonto() {
         return monto;
     }
