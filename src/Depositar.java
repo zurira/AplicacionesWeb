@@ -4,6 +4,10 @@ public class Depositar {
     private double monto;
     private double saldo=0;
 
+    public Depositar(){
+
+    }
+
     public double getMonto() {
         return monto;
     }
