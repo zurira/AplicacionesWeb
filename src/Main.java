@@ -17,10 +17,17 @@ public class Main {
 
             switch(opcion){
                 case 1:
-                    System.out.println("Ingresa el monto a deposirar");
+                    System.out.println("Ingresa el monto a depositar");
                     double monto =scan.nextDouble();
                     depo.deposito(saldo, monto);
                     break;
+
+                case 2:
+                    System.out.println("Ingresa el monto a retirar");
+                    double montoRetiro = scan.nextDouble();
+                    reti.retiro(saldo, montoRetiro);
+                    break;
+
             }
 
         }while(opcion!=4);
