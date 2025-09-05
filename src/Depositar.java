@@ -19,4 +19,12 @@ public class Depositar {
     public void setSaldo(double saldo) {
         this.saldo = saldo;
     }
+
+    public void deposito(){
+        System.out.println("Ingresa el valor a depositar");
+        Scanner sc = new Scanner(System.in);
+        monto = sc.nextDouble();
+        saldo+=monto;
+        System.out.println("Monto depositado "+saldo);
+    }
 }
