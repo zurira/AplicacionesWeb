@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Retirar {
     private double monto;
     private double saldo=0;
@@ -20,6 +22,14 @@ public class Retirar {
 
     public void setSaldo(double saldo) {
         this.saldo = saldo;
+    }
+
+    public void retiro(){
+        System.out.println("Ingresa el monto a reitar");
+        Scanner sc = new Scanner(System.in);
+        monto = sc.nextDouble();
+        saldo=-monto;
+        System.out.println("Monto retirado "+saldo);
     }
 
 }
