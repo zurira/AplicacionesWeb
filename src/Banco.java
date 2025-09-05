@@ -1,6 +1,6 @@
 public class Banco {
     private double monto;
-    private double saldo=0;
+    private double saldo;
 
     public Banco(){
 
