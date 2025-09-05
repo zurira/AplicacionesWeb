@@ -32,7 +32,12 @@ public class Main {
                     consul.consulta(saldo);
                     break;
 
+                case 4:
+                    System.out.println("Saliendo...");
+                    break;
 
+                default:
+                    System.out.println("Opción no válida");
 
             }
 
