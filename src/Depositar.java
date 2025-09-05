@@ -3,10 +3,11 @@ import java.util.Scanner;
 public class Depositar {
 
     public void deposito(Banco saldo, double monto){
-        System.out.println("Ingresa el valor a depositar");
-        Scanner sc = new Scanner(System.in);
-        monto = sc.nextDouble();
-        saldo+=monto;
-        System.out.println("Monto depositado "+saldo);
+      if(monto>0){
+          saldo.setSaldo(saldo.getMonto()+monto);
+          System.out.println("Depósito de" +monto+ "realizado exitosamente");
+      } else {
+          System.out.println("Ingrese un monto válido");
+      }
     }
 }
