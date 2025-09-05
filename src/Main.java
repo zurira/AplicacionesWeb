@@ -28,6 +28,12 @@ public class Main {
                     reti.retiro(saldo, montoRetiro);
                     break;
 
+                case 3:
+                    consul.consulta(saldo);
+                    break;
+
+
+
             }
 
         }while(opcion!=4);
